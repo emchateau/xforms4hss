@@ -23,25 +23,27 @@ Cette leçon suppose que vous ayez :
 - accès à une machine sur laquelle vous pouvez déployer un serveur local, ou avoir accès à un serveur web, pour servir des documents HTML ou XML.
 
 ### XForms et XSLTForms
-[XForms](https://www.w3.org/TR/xforms11/) est un dialecte XML spécialisé dans la création de formulaires web standardisé par le W3C à partir de 2006. Il s’appuie sur une architecture Modèle - Vue - Contrôleur (MVC). En distinguant fond et forme, cette technologie offre de nombreux avantages en termes de possibiliité de réutilisation des formulaires, de compatibilité avec les différents types de périphériques (ordinateurs, téléphones, tablettes, etc.), et d’accessibilité. Plus qu’un simple langage de formulaire, dans sa version 1.1 XForms est devenu un langage [Turing-complet](https://fr.wikipedia.org/wiki/Turing-complet) qui adopte un modèle de [programmation déclaratif](https://fr.wikipedia.org/wiki/Programmation_d%C3%A9clarative) où l’on s’attache à décrire ce que l’on souhaite faire plutôt que comment. Ce langage est capable de soutenir le développement d’applications à grande échelle.
+[XForms](https://www.w3.org/TR/xforms11/) est un dialecte XML spécialisé dans la création de formulaires web standardisé développé par le W3C à partir de 2006. Il s’appuie sur une architecture [Modèle - Vue - Contrôleur (MVC)](https://fr.wikipedia.org/wiki/Modèle-vue-contrôleur). En distinguant fond et forme, cette technologie offre de nombreux avantages en termes de possibiliités de réutilisation des formulaires, de compatibilité avec les différents types de périphériques (ordinateurs, téléphones, tablettes, etc.), et d’accessibilité. Plus qu’un simple langage de formulaire, dans sa version 1.1, XForms est devenu un langage [Turing-complet](https://fr.wikipedia.org/wiki/Turing-complet) qui adopte un modèle de [programmation déclaratif](https://fr.wikipedia.org/wiki/Programmation_d%C3%A9clarative) où l’on s’attache à décrire ce que l’on souhaite faire plutôt que comment. Ce langage est capable de soutenir le développement d’applications à grande échelle et est employé dans plusieurs applications industrielles.
 
-Dans le champ des sciences humaines et sociales, la communauté scientifique a largement adopté le format XML pour la gestion des métadonnées. Plusieurs standards de métadonnées internationaux peuvent ainsi être utiles aux chercheurs à l’instar de la [Text Encoding Initiative (TEI)](https://fr.wikipedia.org/wiki/Text_Encoding_Initiative) ou encore de l’[Encoded Archival Description (EAD)](https://fr.wikipedia.org/wiki/Description_archivistique_encod%C3%A9e), ou encore l’[Encoded Archival Context - Corporate bodies, Persons, Families (EAC-CPF)](https://eac.staatsbibliothek-berlin.de). L’utilisation du format XML du W3C offre beaucoup d’avantages de le contexte de la production des métadonnées en raison de l’existance de technologies de schémas qui permettent la validation des documents et garantit leur validation. Cela permet d’assurer un haut niveau de portabilité et d’interopérabilité, par ailleurs ce format présente une grande souplesse d’utilisation qui s’articule facilement avec de nombreux systèmes d’information. Pour autant, lorsqu’il s’agit de produire des données au format XML, peu de solutions s’offrent réellement aux équipes de recherche mis à par l’édition de documents directement dans un éditeur de texte.
+Dans le champ des sciences humaines et sociales, la communauté scientifique a largement adopté le format XML pour la gestion des métadonnées. Plusieurs standards de métadonnées internationaux peuvent ainsi être utiles aux chercheurs à l’instar de la [Text Encoding Initiative (TEI)](https://fr.wikipedia.org/wiki/Text_Encoding_Initiative), de l’[Encoded Archival Description (EAD)](https://fr.wikipedia.org/wiki/Description_archivistique_encod%C3%A9e), ou encore de l’[Encoded Archival Context - Corporate bodies, Persons, Families (EAC-CPF)](https://eac.staatsbibliothek-berlin.de). L’utilisation du format XML du W3C offre beaucoup d’avantages de le contexte de la production des métadonnées en raison de l’existence de technologies de schémas qui permettent la validation des documents. Cela permet d’assurer un haut niveau de portabilité et d’interopérabilité, par ailleurs ce format présente une grande souplesse d’utilisation qui s’articule facilement avec de nombreux systèmes d’information. Pour autant, lorsqu’il s’agit de produire des données au format XML, peu de solutions s’offrent réellement aux équipes de recherche en dehors de l’édition directe des documents dans un éditeur de code.
 
 La création de formulaires avec XForms permet d’éditer des instances XML directement dans un navigateur, tout en embarquant des fonctionnalités avancées propres aux technologies XML. Elle constitue donc une solution de choix pour faciliter l’édition de documents XML. Celle-ci présente ainsi un intérêt particulier pour les ingénieurs et les chercheurs qui souhaitent travailler dans l’environnement XML. En effet, XForms facilite la mise en place de formulaires dynamiques qui peuvent parfois s’avérer très complexes à mettre en œuvre avec d’autres technologies lorsqu’ils comportent, par exemple, des répétitions, des contrôles sur les valeurs ou des règles de contraintes avancées.  
 
-Malgré des qualités indéniables, cette recommandation du W3C n’a toutefois jamais été prise en charge par les navigateurs et nécessite actuellement l’utilisation d’un client pour s’exécuter. Pour cette leçon, nous utiliserons le client *open source* [XSLTForms](https://github.com/AlainCouthures/declarative4all) développé par Alain Couthures.
+Malgré des qualités indéniables, cette recommandation du W3C n’a toutefois jamais été prise en charge par les navigateurs et nécessite actuellement l’utilisation d’un client pour s’exécuter. Pour cette leçon, nous utiliserons le client libre et *open source* [XSLTForms](https://github.com/AlainCouthures/declarative4all) développé par Alain Couthures.
 
 ### Les Almanachs royaux
-Publiés au format in-8° chaque année entre 1700 et 1792, les [Almanachs royaux](https://fr.wikipedia.org/wiki/Almanach_royal) comportaient, entre autres choses, la liste des membres de la famille royale, des principaux officiers du royaume, ou encore des hauts représentants du clergé. De par la richesse des informations qu’ils contiennent (patronyme des individus, appartenance et position dans un corps, adresse) ces sources intéressent de nombreux historiens. Les Almanachs royaux sont accessibles dans leur intégralité via [Gallica](https://gallica.bnf.fr/ark:/12148/cb34454105m/date.item) ou encore le [centre de recherche du château de Versailles](https://www.chateauversailles-recherche.fr/francais/ressources-documentaires/corpus-electroniques/sources-imprimees/periodiques/l-almanach-royal-1683-1792.html).
+Publiés au format in-8° chaque année entre 1700 et 1792, les [*Almanachs royaux*](https://fr.wikipedia.org/wiki/Almanach_royal) comportaient, entre autres choses, la liste des membres de la famille royale, des principaux officiers du royaume, ou encore des hauts représentants du clergé. De par la richesse des informations qu’ils contiennent (patronyme des individus, appartenance et position dans un corps, adresse) ces sources intéressent nombre d’historiens. Les *Almanachs royaux* sont accessibles dans leur intégralité via [Gallica](https://gallica.bnf.fr/ark:/12148/cb34454105m/date.item) ou encore le [centre de recherche du château de Versailles](https://www.chateauversailles-recherche.fr/francais/ressources-documentaires/corpus-electroniques/sources-imprimees/periodiques/l-almanach-royal-1683-1792.html).
 
-L’exemple utilisé dans le cadre de cette leçon est celui des listes d’experts-jurés parisiens du bâtiment, répartis, à partir de 1690, en deux colonnes : les architectes experts bourgeois et les experts entrepreneurs. Arbitrairement, nous nous appuierons sur la liste des experts pour l’année 1750, disponible en ligne à cette adresse : [<https://gallica.bnf.fr/ark:/12148/bpt6k204719d/f342.item>](https://gallica.bnf.fr/ark:/12148/bpt6k204719d/f342.item). Outre la répartition en deux colonnes, la liste indique pour chaque individu son année d’entrée dans le corps des experts, son patronyme, éventuellement son statut au sein de la communauté, et enfin son adresse.
+L’exemple utilisé dans le cadre de cette leçon est tiré d’une recherche soutenue par l’Agence nationale de recherche sur les experts parisiens (https://experts.huma-num.fr). Il porte sur le dépouillement des listes d’experts-jurés parisiens du bâtiment dans les Almanachs royaux. Ceux-ci se répartissent, à partir de 1690, en deux colonnes : les architectes experts bourgeois et les experts entrepreneurs. Arbitrairement, nous nous appuierons sur la liste des experts pour l’année 1750, disponible en ligne à cette adresse : [<https://gallica.bnf.fr/ark:/12148/bpt6k204719d/f342.item>](https://gallica.bnf.fr/ark:/12148/bpt6k204719d/f342.item). Outre la répartition en deux colonnes, la liste indique pour chaque individu son année d’entrée dans le corps des experts, son patronyme, éventuellement son statut au sein de la communauté, et enfin son adresse.
+
+<!-- @todo insérer affiche des deux colonnes -->
 
 ## Configuration de l’environnement de développement
 Préalablement à cette leçon, vous devez télécharger le client [XSLTForms](https://github.com/AlainCouthures/declarative4all/releases/latest) (`xsltforms.zip`), puis décompresser l’archive à l’emplacement de votre choix sur votre ordinateur. 
 
-Les instances XForms doivent être servies par l’intermédiaire d’un serveur web. Si vous n’en disposez pas, voici comment déployer rapidement un serveur local avec [Python](https://www.python.org/), un langage de programmation largement utilisé et généralement installé par défaut sur les systèmes macOS et Linux, et qu’il vous faudra éventuellement installer sous Windows. 
+Les instances<!-- @rmq je me demande si on ne devrait pas dire formulaire pour éviter la confusion avec les instances --> XForms doivent être servies par l’intermédiaire d’un serveur HTTP. Si vous n’en disposez pas, voici comment déployer rapidement un serveur local avec [Python](https://www.python.org/), un langage de programmation largement utilisé et généralement installé par défaut sur les systèmes MacOS et Linux, et qu’il vous faudra éventuellement installer sous Windows. 
 
-Tout d’abord, il est important de déterminer la version de Python installée sur votre machine. Pour ce faire, vous pouvez entrer l’une des deux commandes suivantes dans votre [émulateur de terminal :
+Tout d’abord, il est important de déterminer la version de Python installée sur votre machine. Pour ce faire, vous pouvez entrer l’une des deux commandes suivantes dans votre terminal ou un émulateur de terminal :
 
 ```bash
 python -v
@@ -51,7 +53,7 @@ python3 -v
 
 Cette commande retourne la version de Python installée (généralement `Python 2.XX` ou `Python 3.XX`). 
 
-À l’aide de la commande `cd`, changez maintenant votre répertoire de travail pour le dossier `xsltforms` que vous avez précédemment dézippé.
+À l’aide de la commande `cd`, changez maintenant votre répertoire de travail pour le dossier `xsltforms` que vous avez précédemment décompressé.
 
  ```bash
 cd chemin/vers/le/répertoire/xsltfoms
@@ -68,11 +70,11 @@ python3 -m http.server 8000
 python -m SimpleHTTPServer 8000
 ```
 
-Dans votre navigateur, vous pouvez désormais vous rendre à l’adresse [`localhost:8000`](http://localhost:8000/). Par défaut, vous devriez voir la liste des fichiers contenus dans le dossier `xsltforms`.
+Dans votre navigateur, vous pouvez désormais vous rendre à l’adresse [`localhost:8000`](http://localhost:8000/). Par défaut, la liste des fichiers contenus dans le dossier `xsltforms` devrait s’afficher.
 
-D’autres solutions existent pour déployer un serveur local (Julia, NodeJS, Apache, PHP, etc). Vous pouvez consulter ce repo Github afin les autres possibilités : <[https://github.com/sardinecan/localhost/](https://github.com/sardinecan/localhost/)>
+D’autres solutions existent pour déployer un serveur local (en Julia, NodeJS, Apache, PHP, etc). Vous pouvez consulter ce répertoire Github pour identifier d’autres possibilités : <[https://github.com/sardinecan/localhost/](https://github.com/sardinecan/localhost/)>
 
-Si vous utilisez VisualStudio, l’extension [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server) peut vous permettre de servir le contenu d’un dossier dans un navigateur. 
+Si vous utilisez VisualStudio Code, l’extension [Live Preview](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server) peut vous permettre de servir le contenu d’un dossier dans un navigateur. 
 
 ## Principes de mise en œuvre 
  À l’aide d’un éditeur de texte, ouvrez le fichier `hello.xml`, l’exemple fourni avec `xsltforms`, afin d’étudier la structure d’un formulaire XForms.
@@ -105,7 +107,7 @@ Si vous utilisez VisualStudio, l’extension [Live Preview](https://marketplace.
 ```
 
 ### Intégration dans une page web
-Reposant sur la syntaxe XML, XForms a été conçu pour s’intégrer directement dans des pages XHTML et pour s’articuler parfaitement avec les autres standards du W3C (CSS et XPath). Afin de distinguer les segments XForms du code XHTML, on utilise des [espaces de noms](https://fr.wikipedia.org/wiki/Espace_de_noms). Dans l’exemple ci-dessus, l’espace de nom XForms est déclaré par l’intermédiaire de la déclaration d’espace de nom `xmlns:xf` (`<html xmlns:xf="http://www.w3.org/2002/xforms"/>`). L’utilisation du préfixe `xf` permet ensuite d’identifier facilement les éléments XForms dans le reste du document.
+Reposant sur la syntaxe XML, XForms a été conçu pour s’intégrer directement dans des pages XHTML et pour s’articuler parfaitement avec les autres standards du W3C (CSS et XPath). Afin de distinguer les segments XForms du code XHTML, on utilise des [espaces de noms](https://fr.wikipedia.org/wiki/Espace_de_noms). Dans l’exemple ci-dessus, l’espace de nom XForms est déclaré par l’intermédiaire d‘une déclaration d’espace de nom `xmlns:xf` (`<html xmlns:xf="http://www.w3.org/2002/xforms"/>`). L’utilisation du préfixe `xf` permet ensuite d’identifier facilement les éléments XForms dans le reste du document.
 
 ```xml
 <xf:input  ref="PersonGivenName"  incremental="true">
@@ -113,7 +115,7 @@ Reposant sur la syntaxe XML, XForms a été conçu pour s’intégrer directemen
 </xf:input>
 ```
 
-La déclaration du client XSLTForms se fait très simplement, par l’intermédiaire d’une instruction de traitement qui est ajoutée dans le préambule du document pointant vers la feuille de transformation `xsltforms.xsl` :
+La déclaration du client XSLTForms se fait très simplement, par l’intermédiaire d’une instruction de traitement qui est ajoutée dans le prologue du document pointant vers la feuille de transformation `xsltforms.xsl` :
 
 ```xml
 <?xml-stylesheet href="xsltforms.xsl" type="text/xsl"?>
@@ -137,6 +139,8 @@ Le **modèle** XForms [`<xf:model/>`](https://www.w3.org/TR/xforms11/#structure-
 
 Le modèle peut également contenir des règles de validation, des contraintes, des déclarations de types de données ou encore des paramètres de soumission, dont nous verrons quelques applications à la fin de cette leçon. Plusieurs modèles peuvent être déclarés au sein d’une même page.
 
+<!-- @quest dans cet exemple il y a un webComponent ? on peut y faire référence directement ? -->
+
 #### Vue
 La **vue** régit l’affichage et la présentation des données. Elle détermine comment les données du modèle sont représentées à l’écran.
 
@@ -153,12 +157,12 @@ La **vue** régit l’affichage et la présentation des données. Elle détermin
 C’est ici que l’on définit les différents champs de saisie des données (`<xf:input/>`), les éléments relatifs aux étiquettes ou à l’aide (`<xf:label/>`, `<xf:hint/>`), ou encore des balises pour afficher dynamiquement des données (`<xf:output/>`).
 
 #### Contrôleur
-La couche **contrôleur** gère les interactions entre la vue et le modèle. Elle orchestre la mise à jour des données en réponse aux actions des utilisateurs et peut exécuter des actions spécifiques comme la soumissions des données. Nous verrons des exemples dans la suite de cette leçon.
+La couche **contrôleur** gère les interactions entre la vue et le modèle. Elle orchestre la mise à jour des données en réponse aux actions des utilisateurs et peut exécuter des actions spécifiques comme la soumission des données. Nous verrons des exemples dans la suite de cette leçon.
 
 Maintenant que nous avons passé en revue les grands principes qui régissent XForms, réalisons notre formulaire pour la saisie des annuaires historiques.
 
-## *Text Encoding Initiative* et modèle de données
-L’étape préalable à la création d’un formulaire de saisie est l’élaboration d’un modèle de données. Pour cette leçon, nous nous appuierons sur le modèle proposé par la [*Text Encoding Initiative*](https://tei-c.org/), un dialecte XML largement adopté par la communauté des sciences humaines et sociales et spécialisé dans le balisage de ressources textuelles.
+## La *Text Encoding Initiative* et modèle de données
+L’étape préalable à la création d’un formulaire de saisie est l’élaboration d’un modèle de données. Pour cette leçon, nous nous appuierons sur le modèle proposé par la [*Text Encoding Initiative (TEI)*](https://tei-c.org/), un dialecte XML largement adopté par la communauté des sciences humaines et sociales pour le balisage de ressources textuelles.
 
 Un document XML-TEI minimal ressemble à ceci :
 ```xml
@@ -203,7 +207,7 @@ Avec ces éléments, nous pouvons envisager la modélisation suivante :
 	- `<tei:roleName/>` pour le statut, 
 	- et `<tei:address/>` pour l’adresse
 
-<!-- @quest ce n’est pas super sémantique, ne veut-on pas plutôt faire une liste de personnes ? -->
+<!-- @quest ce n’est pas super sémantique, ne veut-on pas plutôt faire une liste de personnes ? je en suis pas certain que cela soit plus compliqué -->
 
 Le tout est placé dans une balise `<div/>` de la manière suivante : 
 
@@ -243,7 +247,7 @@ Le tout est placé dans une balise `<div/>` de la manière suivante :
                   </item>
                </list>
             </div>
-				<div type="column"><!-- seconde colonne -->
+						<div type="column"><!-- seconde colonne -->
                <head/>
                <list>
                   <head/>
@@ -267,10 +271,14 @@ Bien évidemment, ce n’est qu’une modélisation possible parmi beaucoup d’
 
 Cette instance, vide pour le moment, peut être sauvegardée dans un fichier que vous nommerez pour l’exercice `instanceAlmanach.xml`, et que vous placerez dans le dossier `xsltforms`. Les commentaires peuvent cependant être supprimés.
 
+<!-- @rmq ne faudrait-il pas dans cette partie expliquer que c’est la structure de fichier que l’on souhaitera mettre à jour avec le formulaire ?-->
+
 ## Construction du formulaire
-Les formulaires XForms ont été conçus pour s’intégrer au sein de pages XHTML. Commencez par créer une page web minimaliste dans le dossier `xsltforms` que vous nommerez `formulaireAlmanach.xml`
+Les formulaires XForms ont été conçus pour être intégrés au sein de pages XHTML. Commencez par créer une page web minimaliste dans le dossier `xsltforms` que vous nommerez `formulaireAlmanach.xml`.
 
 <!-- @quest ne faut-il pas une information sur le fait qu’il doit s’agir d’un document XML ou XHTML ? enjeux pour le service de al page -->
+
+<!-- @rmq EC oui, mais avec la nouvelle version de XSLTForms, ne peut-on pas servir du formulaire dans une page HTML5 ? --->
 
 ```xml
 <!-- // xsltforms/formulaireAlmanach.xml -->
@@ -283,7 +291,7 @@ Les formulaires XForms ont été conçus pour s’intégrer au sein de pages XHT
 </html>
 ```
 
-Afin d’implémenter le client XSLTForms, vous devez ajouter l’instruction de traitement vue plus haut dans le préambule de votre page web.
+Afin d’utiliser le client XSLTForms, vous devez ajouter l’instruction de traitement vue plus haut dans le préambule de votre page web.
 
 ```xml
 <!-- // xsltforms/formulaireAlmanach.xml -->
@@ -310,6 +318,8 @@ Ensuite, il est essentiel de déclarer les espaces de nom pour les différents d
 	xmlns:tei="http://www.tei-c.org/ns/1.0"
 	xmlns:ev="http://www.w3.org/2001/xml-events"
 	lang="fr"/>
+	<!-- ... -->
+</html>
 ```
 
 <div  class="alert alert-warning">
@@ -325,12 +335,14 @@ Si vous travaillez avec Firefox, sachez que ce navigateur ne prend que partielle
   xmlns:ev="http://www.w3.org/2001/xml-events"
 	tei:bogus="https://bugzilla.mozilla.org/show_bug.cgi?id=94270"
 	lang="fr"/>
+	<!-- ... -->
+</html>
 ```
 
 <!-- @quest il y avait la balise fermante </div> dans le document, je ne crois pas qu’elle serve à qqchose -->
 
 ### Déclaration du modèle
-Le modèle doit être placé dans l’entête de la page web avec la balise `<xf:model/>`. Au sein de cette balise, vous ajouterez un sous-élément `<xf:instance/>` pointant vers le fichier `instanceAlmanach.xml` de la manière suivante :
+Le modèle doit être placé dans l’entête de la page XHTML avec la balise `<xf:model/>`. Au sein de cette balise, vous ajouterez un sous-élément `<xf:instance/>` pointant vers le fichier `instanceAlmanach.xml` de la manière suivante :
 
 ```xml
 <!-- // xsltforms/formulaireAlmanach.xml -->
@@ -343,6 +355,7 @@ Le modèle doit être placé dans l’entête de la page web avec la balise `<xf
 ```
 
 ### Le formulaire
+
 À l’instar de HTML, XForms propose plusieurs types de champs. Les principaux sont les suivants :
 
 - [`<xf:input/>`](https://www.w3.org/TR/xforms11/#ui-input) : champ texte ;
@@ -350,7 +363,9 @@ Le modèle doit être placé dans l’entête de la page web avec la balise `<xf
 - [`<xf:select/>`](https://www.w3.org/TR/xforms11/#ui-selectMany) : champ sélection multiple (type *checkbox*) ;
 - [`<xf:select1/>`](https://www.w3.org/TR/xforms11/#ui-selectOne) : champ sélection unique (type *radio*).
 
-Chaque champ du formulaire peut être directement relié à un nœud de l’instance XML par l’intermédiaire d’un chemin XPath qui est indiqué dans un attribut `@ref. Il est par ailleurs possible d’ajouter une étiquette avec la balise [`<xf:label/>`](https://www.w3.org/TR/xforms11/#ui-commonelems-label).
+<!-- @rmq ne faudrait-il pas souligner la structuration plus flexible des éléments de formulaire de XForms par rapport à HTML ? -->
+
+Chaque champ du formulaire peut être directement relié à un nœud de l’instance XML par l’intermédiaire d’un chemin [XPath](https://www.w3.org/TR/xpath/) indiqué dans un attribut `@ref`. Il est par ailleurs possible d’ajouter une étiquette avec la balise [`<xf:label/>`](https://www.w3.org/TR/xforms11/#ui-commonelems-label).
 
 ```xml
 <xf:input ref="mon/chemin/xpath">
@@ -375,7 +390,7 @@ Ajoutons les premiers champs à notre formulaire. Si ce n’est déjà fait, ouv
 
 <!-- @todo Faire un point rapide sur XPath s’il reste de la place à la fin ? -->
 
-Vous pouvez définir une hiérarchie dans votre formulaire à l’aide de l’élément [`<xf:group/>`](https://www.w3.org/TR/xforms11/#ui-group). Parallèlement, l’utilisation du module groupe présente l’avantage de définir un contexte dont vont hériter tous les descendants. D’un point de vue pratique, cela simplifie grandement les expressions XPath et les rend beaucoup plus lisibles !
+Vous pouvez définir une hiérarchie dans votre formulaire à l’aide de l’élément [`<xf:group/>`](https://www.w3.org/TR/xforms11/#ui-group). L’utilisation des groupes présente l’avantage de définir un contexte dont vont hériter tous les descendants. D’un point de vue pratique, cela simplifie grandement l’écriture des expressions XPath et rend le code plus lisible !
 
 ```xml
 <!-- // xsltforms/formulaireAlmanach.xml -->
@@ -391,7 +406,7 @@ Vous pouvez définir une hiérarchie dans votre formulaire à l’aide de l’é
 </xf:group>
 ```
 
-Durant la phase de développement du formulaire, et accessoirement pour observer un peu la magie de XForms, il est utile d’afficher la sérialisation de l’instance XML. Cela vous permettra d’observer les modifications que vous apportez à votre modèle de données en temps réel. Pour ce faire, vous pouvez utiliser l’élément [`<xf:output/>`](https://www.w3.org/TR/xforms11/#ui-output), qui permet d’afficher dynamiquement des données, et la fonction XPath [`fn:serialize()`](https://www.w3.org/TR/xpath-functions-30/#func-serialize).
+Durant la phase de développement du formulaire, et accessoirement pour observer un peu la magie de XForms, il est utile d’afficher la sérialisation de l’instance XML. Cela vous permettra d’observer les modifications que vous apportez à votre modèle de données en temps réel. Pour ce faire, vous pouvez utiliser l’élément [`<xf:output/>`](https://www.w3.org/TR/xforms11/#ui-output), qui permet d’afficher dynamiquement des données avec la fonction XPath [`fn:serialize()`](https://www.w3.org/TR/xpath-functions-30/#func-serialize).
 
 <!-- @todo faire un point sur la gestion de XPath par XForms et XSLTForms -->
 
@@ -412,13 +427,13 @@ Durant la phase de développement du formulaire, et accessoirement pour observer
 
 Vous aurez noté l’ajout de l’attribut `@incremental="true"` sur les champs `<xf:input/>` et `<xf:textarea/>`. Sans entrer trop dans les détails, cet attribut modifie le déclanchement de l’événement [`xforms-value-changed`](https://www.w3.org/TR/xforms11/#evt-valueChanged) pour un champ donné. Concrètement, cela déclenche la mise à jour du modèle à chaque action de l’utilisateur, au fur et à mesure que vous entrez des informations dans dans un champ par exemple.
 
-En vous rendant à l’adresse [http://localhost:8000/formulaireAlmanach.xml](http://localhost:8000/formulaireAlmanach.xml), vous devriez voir votre formulaire contenant les deux premiers champs et la sérialisation de votre instance. En tapant quelques lettres dans un des champs, vous devriez voir votre modèle se mettre à jour instantanément.
+En vous rendant à l’adresse [http://localhost:8000/formulaireAlmanach.xml](http://localhost:8000/formulaireAlmanach.xml), vous devriez voir votre formulaire avec ces deux premiers champs et la sérialisation de votre instance. En tapant quelques lettres dans un des champs, votre modèle devrait être mis à jour instantanément.
 
 {% include figure.html filename="figure2.jpg" caption="Figure 2 : le formulaire en cours de construction." %}
 
-Concernant la répartition en deux colonnes de notre liste d’experts, plusieurs solutions sont possibles pour établir la partie du formulaire afférante. 
+Plusieurs solutions peuvent être utilisées pour traiter avec le formulaire la répartition de la liste d’experts en deux colonnes dans la source.
 
-La première solution consiste à tout coder « en dur ». Cette méthode présente l’avantage d’être simple à mettre en œuvre, dans la mesure où la structure de nos deux colonnes sont identiques. En revanche, cette solution est verbeuse car elle oblige à répéter plusieurs fois les mêmes choses. Elle manque également de souplesse : pour ajouter une troisième colonne, il faudrait modifier le formulaire et le modèle manuellement. 
+La première consiste à tout coder « en dur ». Cette méthode présente l’avantage d’être simple à mettre en œuvre, dans la mesure où la structure de nos deux colonnes sont identiques. En revanche, cette solution est verbeuse car elle oblige à répéter plusieurs fois les mêmes champs. Elle manque également de souplesse : pour ajouter une troisième colonne, il faudrait modifier le formulaire et le modèle manuellement. 
 
 ```xml
 <!-- // xsltforms/formulaireAlmanach.xml -->
@@ -440,7 +455,7 @@ La première solution consiste à tout coder « en dur ». Cette méthode pré
 </xf:group>
 ```
 
-Heureusement, les développeurs de XForms ont pensé à tout, il est ainsi très facile de gérer une collection d’éléments qui partagent une même structure. En effet, la balise [`<xf:repeat/>`](https://www.w3.org/TR/xforms11/#ui-repeat) permet de propager des règles communes à un ensemble de nœuds identifiés par l’attribut `@nodeset`. En l’espèce, plutôt que d’ajouter deux éléments `<xf:group/>` correspondant aux deux colonnes, nous pouvons simplement ajouter un élément `<xf:repeat nodeset="tei:div[@type='column']"/>`. Tous les champs ou contrôles que vous ajouterez à l’intérieur de cette balise seront automatiquement mapper vers le nœuds cibles.
+Heureusement, les développeurs de XForms ont pensé à tout, il est ainsi très facile de gérer une collection d’éléments qui partagent une même structure. En effet, la balise [`<xf:repeat/>`](https://www.w3.org/TR/xforms11/#ui-repeat) permet de propager des règles communes à un ensemble de nœuds identifiés par l’attribut `@nodeset`. En l’espèce, plutôt que d’ajouter deux éléments `<xf:group/>` correspondant aux deux colonnes, nous pouvons simplement ajouter un élément `<xf:repeat nodeset="tei:div[@type='column']"/>`. Tous les champs ou contrôles que vous ajouterez à l’intérieur de cette balise seront automatiquement mappés vers le nœuds cibles.
 
 Afin d’expérimenter cette fonctionnalité, vous pouvez ajouter un champ texte pour le titre des colonnes, puis observez le résultat dans votre navigateur.
 
@@ -454,7 +469,7 @@ Afin d’expérimenter cette fonctionnalité, vous pouvez ajouter un champ texte
 ```
 {% include figure.html filename="figure3.jpg" caption="Figure 3 : l’élément repeat." %}
 
-Efficace, non ? Concernant les listes à proprement parlé, elles ne devraient pas vous poser de difficulté particulière, il suffit simplement d’appliquer les mêmes méthodes que nous avons vues jusqu’à présent, cela va très vite à faire ! 
+Efficace, non ? Concernant les listes à proprement parler, elles ne devraient pas vous poser de difficulté particulière, il suffit simplement d’appliquer les mêmes méthodes que précédemment. C’est très vite fait ! 
 
 ```xml
 <!-- // xsltforms/formulaireAlmanach.xml -->
@@ -496,17 +511,21 @@ Efficace, non ? Concernant les listes à proprement parlé, elles ne devraient p
 </xf:group>
 ```
 
-Concernant le statut, nous avons utilisé une liste à choix unique ([`<xf:select1/>`](https://www.w3.org/TR/xforms11/#ui-selectOne)) afin de vous illustrer la syntaxe, mais selon votre envie, vous pouvez tout aussi bien choisir un champ texte classique. Dans une liste à choix unique ou multiple, chaque choix est définit par une balise `<xf:item/>`. Cette dernière possède deux sous-éléments :
+Concernant le statut, nous avons utilisé une liste à choix unique ([`<xf:select1/>`](https://www.w3.org/TR/xforms11/#ui-selectOne)) afin d’illustrer la syntaxe, mais selon votre envie, vous pouvez tout aussi bien choisir un champ texte classique. Dans une liste à choix unique ou multiple, chacun de ces choix est défini par une balise `<xf:item/>` qui possède deux sous-éléments :
 
 - `<xf:label/>` pour l’étiquette qui s’affichera dans votre interface ;
 - `<xf:value/>` pour la valeur qui sera attribuée au nœud ciblé (`roleName` en l’occurence).
 
-En revanche, comme vous l’aurez remarqué, nous n’avons mis qu’un seul élément `<item/>` par `<list/>` dans le modèle de données. C’est tout simplement parce que, à la différence de la répartition des experts en deux colonnes qui est constante tout au long du 18e siècle, il est impossible de savoir à l’avance combien chaque colonne comptera d’experts bourgeois ou d’experts entrepreneurs. Il est donc nécessaire d’ajouter des contrôles afin d’être en mesure d’insérer (ou de supprimer) des `<item/>` directement depuis l’interface de saisie.
+En revanche, comme vous l’aurez remarqué, nous n’avons mis qu’un seul élément `<item/>` par `<list/>` dans le modèle de données.<!-- @rmq pas clair --> C’est tout simplement parce que, à la différence de la répartition des experts en deux colonnes qui est constante tout au long du XVIII^e^ siècle, il est impossible de savoir à l’avance combien chaque colonne comptera d’experts bourgeois ou d’experts entrepreneurs. Il est donc nécessaire d’ajouter des contrôles afin d’être en mesure d’insérer (ou de supprimer) des `<item/>` directement depuis l’interface de saisie.
+
+<!-- @rmq on n’explique pas pourquoi on utilise @nodeset -->
 
 <!-- @quest peut être pas ici, mais il faudrait sans doute quelque part comparer ce que propose HTML et XForms. Au sens où le modèle déclaratif de XForms permet une meilleure gestion des champs de formulaires ainsi qu’une meilleure structuration -->
 
+<!-- @rmq (EC) oui, faire cette comparaison -->
+
 ### Les contrôles
-Les contrôles vont nous permettre d’intéragir directement avec le modèle au regard d’événements déclenchés par des actions : par exemple, lors d’un clic sur un bouton, lors de la mise à jour de la valeur d’un champ, lors de la soumission du formulaire, etc.
+Les contrôles vont nous permettre d’interagir directement avec le modèle au regard d’événements déclenchés par des actions : par exemple, lors d’un clic sur un bouton, lors de la mise à jour de la valeur d’un champ, lors de la soumission du formulaire, etc.
 
 #### Insérer des éléments
 La balise [`<insert/>`](https://www.w3.org/TR/xforms11/#action-insert) autorise l’insertion d’éléments. Ses attributs permettent de préciser quel(s) élément(s) doivent être cloné(s) et où ils doivent être placés. Cette insertion est déclenchée par un événements. Rappelez-vous, au début de cette leçon nous avons déclaré un espace de nom de manière anticipée (`xmlns:ev="http://www.w3.org/2001/xml-events"`), nous allons nous en servir maintenant.
@@ -601,12 +620,12 @@ Commençons par ajouter un identifiant (`@id`) à notre élément `<xf:repeat/>`
 </xf:repeat>
 ```
 
-L’ajout de cet identifiant créer un index des « répétitions » qu’il est possible de d’interroger avec la fonction [`index()`](https://www.w3.org/TR/2003/PR-xforms-20030801/slice7.html#fn-index). Ensuite, sur l’élément ``<xf:insert/>`, il suffit simplement de modifier la valeur de l'attribut `@at="last()"` par `@at="index('listItem')"`. Dès lors, si vous modifiez une entrée de la liste et que vous cliquez sur le bouton pour ajouter une entrée, cette dernière sera insérée à la suite de l'item sur lequel est établi le focus.
+L’ajout de cet identifiant créer un index des « répétitions » qu’il est possible de d’interroger avec la fonction [`index()`](https://www.w3.org/TR/2003/PR-xforms-20030801/slice7.html#fn-index). Ensuite, sur l’élément ``<xf:insert/>`, il suffit simplement de modifier la valeur de l’attribut `@at="last()"` par `@at="index('listItem')"`. Dès lors, si vous modifiez une entrée de la liste et que vous cliquez sur le bouton pour ajouter une entrée, cette dernière sera insérée à la suite de l'item sur lequel est établi le focus.
 
 {% include figure.html filename="figure4.jpg" caption="Figure 4 : la fonction index()." %}
 
 #### Mettre à jour la valeur d’un nœud
-Si le contenu du dernier item n’est pas vide, lorsque vous cliquez sur le bouton « ajouter un expert », il ne vous aura pas échappé que le contenu de cet item est également copié. C’est simplement parce que `<xf:insert/>` induit une [copie profonde](https://developer.mozilla.org/fr/docs/Glossary/Deep_copy) (*deep copy*). Il est cependant possible d’effacer le contenu des éléments nouvellement créés avec la balise [`<xf:setvalue/>`](https://www.w3.org/TR/xforms11/#action-setvalue). Trois attributs nous seront utiles :
+Lorsque le contenu du dernier item n’est pas vide, lorsque vous cliquez sur le bouton « ajouter un expert », vous aurez noté que le contenu de cet item est recopié. C’est simplement parce que `<xf:insert/>` induit une [copie profonde](https://developer.mozilla.org/fr/docs/Glossary/Deep_copy) (*deep copy*). Il est cependant possible d’effacer le contenu des éléments nouvellement créés avec la balise [`<xf:setvalue/>`](https://www.w3.org/TR/xforms11/#action-setvalue). Trois attributs nous seront utiles :
 
 - `@ref` : permet de cibler le nœud dont nous souhaitons mettre à jour la valeur ;
 - `@value` : précise la valeur que nous souhaitons attribuer au nœud ciblé avec `@ref ` ;
